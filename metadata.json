@@ -1,0 +1,8 @@
+{
+  "name": "TNDER FF MARKET",
+  "description": "Secure Free Fire ID Marketplace \u0026 Social Platform featuring an AI-powered Account Scanner and Escrow transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
